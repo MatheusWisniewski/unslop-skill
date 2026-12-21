@@ -1,0 +1,7 @@
+{
+  "$schema": "https://antigravity.google/schemas/v1/plugin.json",
+  "name": "unslop",
+  "displayName": "Unslop — Design Engineering & High-Craft UI",
+  "version": "1.0.0",
+  "description": "Design-engineering, anti-slop UX audit, and high-craft UI skill bundle for building and refactoring interfaces."
+}
