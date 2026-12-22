@@ -17,7 +17,7 @@ skills/unslop/
     ├── pass3-craft-type.md               # Pass 3: OKLCH/lighting (COL), geometry (GEO), type (TYP)
     ├── pass4-mobile-motion-aiux.md       # Pass 4: Mobile (MOB), motion (MOT), AI trust (AIUX)
     ├── signature-craft.md                # High-craft recipes: lighting, physics, baseline CSS, polish
-    └── component-patterns.md             # Widget-specific UX: file uploaders (UPL), data tables (TBL)
+    └── component-patterns.md             # Widget-specific UX: uploaders (UPL), tables (TBL), checkout (CHK), search (SRH)
 ```
 
 ## Installation

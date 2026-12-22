@@ -63,11 +63,11 @@ description: >
 
 | Task | Load Reference File(s) |
 | :--- | :--- |
-| Full Audit / `"unslop my project"` / `"polish UI"` | `references/pass1-subtract-ia.md`, `references/pass2-resilience-a11y.md`, `references/pass3-craft-type.md`, `references/pass4-mobile-motion-aiux.md`, `references/signature-craft.md` (+ `references/component-patterns.md` when matching widgets such as uploaders/dropzones or data tables exist) |
+| Full Audit / `"unslop my project"` / `"polish UI"` | `references/pass1-subtract-ia.md`, `references/pass2-resilience-a11y.md`, `references/pass3-craft-type.md`, `references/pass4-mobile-motion-aiux.md`, `references/signature-craft.md` (+ `references/component-patterns.md` when matching widgets such as uploaders/dropzones, data tables, checkout/option selectors, or search/command palettes exist) |
 | Greenfield UI / Landing / Marketing Page | `references/pass1-subtract-ia.md`, `references/pass3-craft-type.md`, `references/pass4-mobile-motion-aiux.md`, `references/signature-craft.md` (+ `A11Y` baseline) |
 | Dashboard / Data Table / Charts | `references/pass1-subtract-ia.md`, `references/pass2-resilience-a11y.md`, `references/pass3-craft-type.md`, `references/component-patterns.md` |
 | Form / Onboarding / Checkout / File Upload | `references/pass2-resilience-a11y.md`, `references/pass3-craft-type.md`, `references/pass4-mobile-motion-aiux.md`, `references/component-patterns.md` |
-| Modal / Drawer / Popover / Interactive Gestures | `references/pass1-subtract-ia.md`, `references/pass2-resilience-a11y.md`, `references/pass4-mobile-motion-aiux.md`, `references/signature-craft.md` |
+| Modal / Drawer / Popover / Toasts / Search / Gestures | `references/pass1-subtract-ia.md`, `references/pass2-resilience-a11y.md`, `references/pass4-mobile-motion-aiux.md`, `references/signature-craft.md` (+ `references/pass3-craft-type.md` `TYP-06` for toasts; `references/component-patterns.md` `SRH` for search/command palettes) |
 | Design System / Pure CSS / Tokens | `references/pass3-craft-type.md`, `references/pass2-resilience-a11y.md` (`A11Y` contrast/focus), `references/pass4-mobile-motion-aiux.md` (`MOT`), `references/signature-craft.md` |
 | AI Feature / Chat / Agent UI | `references/pass4-mobile-motion-aiux.md`, `references/pass2-resilience-a11y.md`, `references/pass3-craft-type.md` |
 | Settings / Admin / Email Templates | `references/pass1-subtract-ia.md`, `references/pass2-resilience-a11y.md`, `references/pass3-craft-type.md` |
