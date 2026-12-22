@@ -10,7 +10,7 @@
 * **`[SUB-03]` Card-inside-card nesting `[visual]`:** Never wrap a map, chart, table, or image inside a padded card inside another card. Bleed media cleanly to its parent's edges.
 * **`[SUB-04]` Duplicate visual mechanisms `[judgment]`:** Remove redundant *visual* feedback doing one job (e.g., progress bar *and* step counter, decorative icon repeating adjacent text). **Precedence:** Never remove accessible text labels (`GEO-07`, `A11Y-02`) or `aria-live` status announcements (`A11Y-07`).
 * **`[SUB-05]` Bolted-on input controls `[visual]`:** Place secondary input actions (clear, search, unit, paste) *inside* the input wrapper (with proper padding so clicking them focuses the input) rather than floating beside it.
-* **`[SUB-06]` Premature & dead chrome `[grep]`:** Hide controls irrelevant to the current state (e.g., "Export" on an empty canvas) and remove or implement stubbed `href="#"`, `onClick={() => console.log(...)}`, or no-op buttons/orphan banners.
+* **`[SUB-06]` Premature & dead chrome `[grep]`:** Hide controls irrelevant to the current state (e.g., "Export" on an empty canvas, or bulk toolbar actions like `Select all`/`Archive`/`Delete` on an empty list/inbox—leave only the primary empty-state CTA) and remove or implement stubbed `href="#"`, `onClick={() => console.log(...)}`, or no-op buttons/orphan banners.
 * **`[SUB-07]` Flattened container nesting `[grep]`:** Collapse redundant wrapper `<div>`s that add gratuitous padding and flatten visual hierarchy.
 
 ---
@@ -31,9 +31,9 @@
 ---
 
 ## `[IA]` Information Architecture, Hierarchy & Navigation
-* **`[IA-01]` Single clear primary action `[visual]`:** Establish **1 filled primary CTA** per view (visible above the fold on desktop and mobile); demote secondary actions to ghost/outline, collapse `>3` secondary actions into an overflow menu, and isolate destructive actions. Eliminate competing focal points.
+* **`[IA-01]` Single clear primary action (Hick's Law) `[visual]`:** Establish **1 filled primary CTA** per view (visible above the fold on desktop and mobile)—never place two equal-weight primary buttons side by side (e.g., `Start free trial` + `Subscribe now`). Demote secondary actions to ghost/outline buttons or plain text links, collapse `>3` secondary actions into a `More options` / overflow menu, and isolate destructive actions. Eliminate competing focal points.
 * **`[IA-02]` Task-driven grouping & real navigation `[judgment]`:** Group UI by user workflow (not database tables/API endpoints). Audit top-level nav against real workflows; remove filler links (propose removals in Mode C if product-owned).
-* **`[IA-03]` Progressive disclosure `[visual]`:** Use tabs, drawers, command palettes (`⌘K`), or expandable panels instead of dumping dashboards, filters, exports, and settings onto a single screen.
+* **`[IA-03]` Progressive disclosure `[visual]`:** Surface only the `2–3` core controls upfront and hide advanced/secondary settings behind tabs, drawers, command palettes (`⌘K`), or collapsed disclosures showing what's inside (e.g., `Advanced · 4 more`) instead of dumping every slider, filter, export, and setting onto one screen.
 * **`[IA-04]` Wayfinding & active nav states `[visual]`:** Every screen must answer: *Where am I? Where can I go? What's there? How do I get out?* Use content-specific nav names (`"Invoices"`, `"Library"`) over vague umbrellas (`"Home"`/`"Items"`). Deeply nested views must include breadcrumbs, clear page titles, and an obvious return path. Highlight parent nav items accurately on nested sub-routes (with `aria-current="page"`).
 * **`[IA-05]` No stacked modals `[visual]`:** Never open a dialog on top of another dialog; transition content in place or use a dedicated route/drawer.
 * **`[IA-06]` URL-synced state (PII-safe) `[auto]`:** Sync multi-step flows, tabs, filters, and sort order to URL query params / history so browser Back and reload work cleanly. **Security:** Never persist PII, emails, auth tokens, or payment fields in URLs/logs/Referer; validate all parsed URL params against an allowlist.
