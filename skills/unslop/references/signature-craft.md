@@ -122,7 +122,7 @@ kbd {
 - **Optical text centering:** `text-box: trim-both cap alphabetic;` inside `@supports (text-box: trim-both cap alphabetic)` stops labels sitting low inside buttons and badges.
 - **`clip-path: inset()` & `mask-image` animations:** Use for razor-sharp segmented-control active pills, image reveals, color inversions, comparison sliders, and hold-to-confirm button fills (GPU-composited, crisp transitions without layout shifts).
 - **Relative color syntax & `color-mix()`:** Derive hover/active/tint states directly from semantic tokens (`oklch(from var(--accent) calc(l - 0.05) c h)` or `color-mix(in oklab, var(--accent), black 8%)`) instead of maintaining disconnected hex tables.
-- **`subgrid`, `@container` & shared-element transitions:** Align sibling card footers/headers with `grid-template-rows: subgrid`; adapt reusable cards via `@container`; reuse the same **`layoutId`** (Motion/Framer Motion) or native **`view-transition-name`** / `document.startViewTransition()` so elements morph continuously across states and views instead of unmounting and remounting (skip when `prefers-reduced-motion: reduce` matches).
+- **`subgrid`, `@container` & view transitions (no white flash):** Align sibling card footers/headers with `grid-template-rows: subgrid`; adapt reusable cards via `@container`; opt into cross-document **`@view-transition { navigation: auto; }`** for smooth, zero-white-flash page transitions, and reuse the same **`layoutId`** (Motion/Framer Motion) or **`view-transition-name`** / `document.startViewTransition()` so elements morph continuously across states and views instead of unmounting and remounting (skip when `prefers-reduced-motion: reduce` matches).
 
 ---
 
