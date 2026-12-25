@@ -53,7 +53,7 @@ description: >
 4. **6-state resilience:** Handle `empty (0)`, `single (1)`, `ideal`, `overflow (100+)`, `loading` (anti-flicker), and `error` (What/Why/Next).
 5. **No slop defaults:** No unrequested purple gradients, `bg-clip-text` hero headings, `backdrop-blur` over empty canvas, emojis as UI icons, or placeholder leaks.
 6. **Physical craft:** Tint neutrals/shadows to brand hue; use **border OR shadow** (never ghost cards) with `border: 1px solid transparent` under shadow-only cards for forced-colors, layered light-mode shadows, or dark-mode top-edge highlights (`inset 0 1px 0`); concentric radii `inner = max(0, outer - padding - border)`.
-7. **Typography:** `tabular-nums` on numbers, `min-w-0` + truncation recovery, `16px+` mobile inputs, `text-wrap: balance` on headings.
+7. **Typography:** `font-variant-numeric: tabular-nums` on live/updating digits (timers, counters, scores, progress `%`) and tabular numbers, `min-w-0` + truncation recovery, `16px+` mobile inputs, `text-wrap: balance` on headings.
 8. **Motion & feel:** Custom `cubic-bezier(0.23, 1, 0.32, 1)` `ease-out` ≤250ms (`transform`/`opacity`), `@media (hover: hover) and (pointer: fine)` on hover effects, tactile `:active` press, respect `prefers-reduced-motion`, zero CLS on state swaps.
 9. **Security:** Never leak PII/secrets into URL-persisted state; sanitize AI markdown/citations and allowlist URL schemes.
 
