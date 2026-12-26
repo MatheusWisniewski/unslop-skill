@@ -53,8 +53,8 @@ Subtle `4%` top-to-bottom lightness shift + inner rim light + crisp tinted conta
 }
 ```
 
-### Translucent Floating Chrome (Only Over Scrolling Content)
-Never stack two light translucent layers. Replace hard sticky-header borders with a scroll-edge mask fade:
+### Full-Bleed Canvas & Layered Glass (Only Over Rich Media, Maps, or Scrolling Content)
+On `Experience`, `Persuade`, or spatial/map-centric views, let the hero visual or live map **bleed full-bleed edge-to-edge** (`SUB-03`) and float compact detail sheets, pills, or toolbars on top using layered glass (`backdrop-filter: blur()`) with a `1px` specular rim. Never apply glass over empty flat backgrounds (`SLOP-03`), never stack two light translucent layers, and preserve `≥4.5:1` text contrast (`A11Y-01`). Replace hard sticky-header borders with a scroll-edge mask fade:
 
 ```css
 .toolbar-floating {
@@ -67,6 +67,9 @@ Never stack two light translucent layers. Replace hard sticky-header borders wit
   .toolbar-floating { background: var(--surface-0); backdrop-filter: none; }
 }
 ```
+
+### Ambient / Environmental Lighting (`Experience` & Media-Backed Views Only)
+When a screen represents a live environment, time of day, or rich media scene (e.g., daylight vs. night sky, album art, map horizon), derive subtle ambient surface tinting and glass rim catchlights from the active scene so the chrome feels physically present—never spray arbitrary neon halos on dense `Operate` dashboards (`SLOP-04`), and verify `≥4.5:1` text contrast across every lighting state (`A11Y-01`).
 
 ### Subtle Grain Dithering (Kills 8-Bit Dark Gradient Banding)
 Layer a tiny SVG turbulence noise overlay at `opacity: 0.02–0.04` with `pointer-events: none` over large dark gradients so color ramps feel filmic instead of banded.
