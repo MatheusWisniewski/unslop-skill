@@ -1,6 +1,6 @@
 # Signature Craft — High-Polish UI Playbook
 
-> Load during **greenfield design**, **Pass 3/4 polish**, or **gesture/design-system work** after `A11Y`/`FRM`/`STA` fundamentals are solid. Honor Gate 0 precedence (`User Request > Repo DS/Brand > A11Y/FRM/STA > Craft`).
+> Load during **greenfield design**, **Pass 3/4 polish**, or **gesture/design-system work** after `A11Y`/`FRM`/`STA` fundamentals are solid. Honor Gate 0 precedence (`User Request > Repo DS/Brand > A11Y/FRM/STA > Craft`). Items marked **`[opt-in]`** are expressive/taste-dependent: never force them on routine edits or dense `Operate` apps—apply only when requested or propose 1–2 targeted upgrades for approval.
 
 ---
 
@@ -68,10 +68,10 @@ On `Experience`, `Persuade`, or spatial/map-centric views, let the hero visual o
 }
 ```
 
-### Ambient / Environmental Lighting (`Experience` & Media-Backed Views Only)
+### Ambient / Environmental Lighting (`Experience` & Media-Backed Views Only) `[opt-in]`
 When a screen represents a live environment, time of day, or rich media scene (e.g., daylight vs. night sky, album art, map horizon), derive subtle ambient surface tinting and glass rim catchlights from the active scene so the chrome feels physically present—never spray arbitrary neon halos on dense `Operate` dashboards (`SLOP-04`), and verify `≥4.5:1` text contrast across every lighting state (`A11Y-01`).
 
-### Subtle Grain Dithering (Kills 8-Bit Dark Gradient Banding)
+### Subtle Grain Dithering (Kills 8-Bit Dark Gradient Banding) `[opt-in]`
 Layer a tiny SVG turbulence noise overlay at `opacity: 0.02–0.04` with `pointer-events: none` over large dark gradients so color ramps feel filmic instead of banded.
 
 ### Eased Scrim Gradients & Grouped Overlap Opacity
@@ -138,12 +138,12 @@ kbd {
 - **Toast stack depth, fan-out, dedup & undo ring:** Collapse simultaneous bursts into a compact depth-scaled stack that fans out smoothly on hover/focus (or tap on touch devices) and dismisses with swipe velocity (`~0.11 px/ms`). Deduplicate identical repeats into one toast with a `tabular-nums` count badge (`×2`, `×3`), scale auto-dismiss timers by message length, keep error/action-required toasts persistent until manually closed, and embed a radial countdown ring on reversible destructive undo snackbars (all timers paused on hover/`focus-within`/`visibilitychange`).
 - **Overlapping state swaps:** Overlap outgoing and incoming states simultaneously instead of `out → blank beat → in` gaps (prevent empty flashes between view/content transitions).
 - **Stagger & follow-through settling:** Stagger list rows by **`~30ms` per row** (never `200ms`; cap total `≤250ms`) with only **one** focal animation per viewport. Let secondary details (badges, counters, subtext) trail the parent container's settle by **`~40–50ms`** instead of stopping rigidly in unison.
-- **Tactile knob stretch (`~12%`):** On toggle switches or range thumbs, subtly elongate the thumb along its axis (`scaleX(1.12)`) while pressed or traveling, then settle crisply to `1`.
+- **Tactile knob stretch (`~12%`) `[opt-in]`:** On toggle switches or range thumbs, subtly elongate the thumb along its axis (`scaleX(1.12)`) while pressed or traveling, then settle crisply to `1`.
 - **Success confirmation pulse:** Trigger a single restrained scale pulse (`1 → 1.04 → 1`) on meaningful success commits (paired with a color/icon cue, never looping).
-- **Pointer-following hairline border sheen (dark cards only):** Gate behind `@media (hover: hover) and (pointer: fine)`; render a subtle radial gradient mask on a `1px` `::before` ring updating only the gradient origin (never animate layout or parent-inherited child transforms).
+- **Pointer-following hairline border sheen (dark cards only) `[opt-in]`:** Gate behind `@media (hover: hover) and (pointer: fine)`; render a subtle radial gradient mask on a `1px` `::before` ring updating only the gradient origin (never animate layout or parent-inherited child transforms).
 - **Smart streaming auto-scroll:** Stick to bottom while user is near bottom; yield *immediately* on upward wheel/touch/scroll and surface a floating `"Jump to latest"` pill.
-- **Multimodal feedback restraint:** Align visual + optional haptic/sound on the exact causal frame; reserve for high-value commits (toggle snap, success, error).
-- **Optional showcase moments (`Persuade` / `Experience` only):** Pick **at most 1**, never in dense `Operate` apps, and gate behind `prefers-reduced-motion: no-preference`: subtle cursor-magnetic CTA lean (`@media (hover: hover) and (pointer: fine)`), velocity-proportional drag tilt, playful liquid icon fill for rare delight, or CSS scroll-driven parallax header collapse (`animation-timeline: scroll()`).
+- **Multimodal feedback restraint `[opt-in]`:** Align visual + optional haptic/sound on the exact causal frame; reserve for high-value commits (toggle snap, success, error).
+- **Optional showcase moments (`Persuade` / `Experience` only) `[opt-in]`:** Pick **at most 1**, never in dense `Operate` apps, and gate behind `prefers-reduced-motion: no-preference`: subtle cursor-magnetic CTA lean (`@media (hover: hover) and (pointer: fine)`), velocity-proportional drag tilt, playful liquid icon fill for rare delight, or CSS scroll-driven parallax header collapse (`animation-timeline: scroll()`).
 
 ---
 
