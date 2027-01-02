@@ -54,7 +54,7 @@ description: >
 1. **Reuse repo primitives & semantic tokens** before inventing new components or hardcoded hex colors.
 2. **Every interactive element** is native `<button>`/`<a>`, keyboard-reachable, has `≥3:1` `:focus-visible` ring, and `≥24×24px` hit area (`44×44px` target on touch).
 3. **WCAG contrast:** `≥4.5:1` body text; `≥3:1` large text, icons, and interactive control boundaries; never color-only status.
-4. **6-state resilience:** Handle `empty (0)`, `single (1)`, `ideal`, `overflow (100+)`, `loading` (anti-flicker), and `error` (What/Why/Next).
+4. **6-state resilience & zero flicker:** Handle `empty (0)`, `single (1)`, `ideal`, `overflow (100+)`, `loading` (never blink skeletons `<300ms`; once shown hold `≥300ms`; always transition/stagger-dissolve into content—never hard-swap), and `error` (What/Why/Next).
 5. **No slop defaults:** No unrequested purple gradients, `bg-clip-text` hero headings, `backdrop-blur` over empty canvas, emojis as UI icons, or placeholder leaks.
 6. **Physical craft:** Tint neutrals/shadows to brand hue; use **border OR shadow** (never ghost cards) with `border: 1px solid transparent` under shadow-only cards for forced-colors, layered light-mode shadows, or dark-mode top-edge highlights (`inset 0 1px 0`); concentric radii `inner = max(0, outer - padding - border)`.
 7. **Typography:** `font-variant-numeric: tabular-nums` on live/updating digits (timers, counters, scores, progress `%`) and tabular numbers, `min-w-0` + truncation recovery, `16px+` mobile inputs, `text-wrap: balance` on headings.
